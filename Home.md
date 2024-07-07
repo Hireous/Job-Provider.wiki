@@ -1,4 +1,4 @@
-# ## Welcome to the Job-Provider In United State
+# ## Welcome to the Job-Provider Company In United State
 ## Hire Experts or Land Your Dream Job Anytime,
 ## Anywhere.
 ## Empowering Thousands of Small Businesses, hireo
